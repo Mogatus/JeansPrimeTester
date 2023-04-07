@@ -21,4 +21,8 @@
         <item>Sieve of Eratosthenes</item>
         <item>to be continued</item>
     </string-array>
+    <string name="from">From</string>
+    <string name="to">To</string>
+    <string name="show_primes">Show Primes</string>
+    <string name="show_palindromes">Show Palindromes</string>
 </resources>
